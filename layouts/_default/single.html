@@ -23,7 +23,7 @@
 
   <!-- Post Tags -->
   {{- if .Params.categories -}}
-  <footer class="mt-12 flex flex-wrap">
+  <footer class="post-categories mt-12 flex flex-wrap">
     {{- range .Params.categories -}} {{- $href := print (absURL "categories/") (urlize .)
     -}}
     <a

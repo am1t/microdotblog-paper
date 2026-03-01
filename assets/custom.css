@@ -68,3 +68,156 @@
   a.reply-by-email {
     margin-right:10px;
   }
+
+/* ============================================================
+   Migrated custom styles
+   ============================================================ */
+
+/* --- Fonts --- */
+@font-face {
+  font-family: lato;
+  src: url('fonts/Lato-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: lato;
+  src: url('fonts/Lato-Bold.woff2') format('woff2');
+  font-weight: bold;
+}
+@font-face {
+  font-family: lato;
+  src: url('fonts/Lato-Italic.woff2') format('woff2');
+  font-style: italic;
+}
+@font-face {
+  font-family: lato;
+  src: url('fonts/Lato-BoldItalic.woff2') format('woff2');
+  font-weight: bold;
+  font-style: italic;
+}
+@font-face {
+  font-family: roboto_slab;
+  src: url('fonts/RobotoSlab-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: roboto_slab;
+  src: url('fonts/RobotoSlab-Bold.woff2') format('woff2');
+  font-weight: bold;
+}
+
+/* Atkinson Hyperlegible (commented out — uncomment to enable)
+@font-face {
+  font-family: atkinson_hyperlegible;
+  src: url('fonts/Atkinson-Hyperlegible-Regular-102a.woff2') format('woff2');
+}
+@font-face {
+  font-family: atkinson_hyperlegible;
+  src: url('fonts/Atkinson-Hyperlegible-Bold-102a.woff2') format('woff2');
+  font-weight: bold;
+}
+@font-face {
+  font-family: atkinson_hyperlegible;
+  src: url('fonts/Atkinson-Hyperlegible-Italic-102a.woff2') format('woff2');
+  font-style: italic;
+}
+@font-face {
+  font-family: atkinson_hyperlegible;
+  src: url('fonts/Atkinson-Hyperlegible-BoldItalic-102a.woff2') format('woff2');
+  font-weight: bold;
+  font-style: italic;
+}
+*/
+
+/* --- Layout width (overrides --w from app.css) --- */
+:root {
+  --w: 100rem;
+}
+
+/* --- Body font: Lato --- */
+body {
+  font-family: lato, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* --- Heading font: Roboto Slab --- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: roboto_slab, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* --- Site title font (class added to <a> in header.html) --- */
+.site-name {
+  font-family: roboto_slab, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  max-width: none;
+}
+
+/* --- Links inside post content --- */
+/* .e-content replaces the old .post-content in the new theme */
+.e-content a {
+  border-bottom-width: thin;
+  border-bottom-style: dotted;
+  font-weight: 500;
+}
+
+/* --- Blockquotes inside post content --- */
+.e-content blockquote {
+  border-left-width: thin;
+  font-style: italic;
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+/* --- Post separator (used in archive page between month groups) --- */
+hr.post-separator {
+  border: none;
+}
+hr.post-separator:before {
+  content: "\21DC \2015 \2015 \21DD";
+}
+
+/* --- Hide category tags footer on single posts --- */
+/* .post-categories class added to the categories <footer> in single.html */
+.post-categories {
+  display: none;
+}
+
+/* --- "Recently I read" linklog section on homepage --- */
+.all_borders {
+  border-width: 1px;
+  border-style: solid;
+  border-color: currentColor;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+#recently_read {
+  margin-bottom: 20px;
+}
+#recently_read a {
+  border-bottom-width: thin;
+  border-bottom-style: dotted;
+  font-weight: bold;
+}
+
+/* --- Micro.blog reply plugin styling --- */
+.microblog_reply_signin a {
+  text-decoration: underline;
+}
+.microblog_reply_textarea textarea {
+  border-style: solid;
+  border-width: 1px;
+  box-sizing: border-box;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-color: currentColor;
+}
+.microblog_reply_button input {
+  text-decoration: underline;
+  color: currentColor;
+}
+
+/* --- Bookshelf plugin styling --- */
+h3.bookshelf__title {
+  font-family: lato, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.bookshelf a {
+  border-bottom-width: thin;
+  border-bottom-style: dotted;
+  font-weight: 500;
+}
